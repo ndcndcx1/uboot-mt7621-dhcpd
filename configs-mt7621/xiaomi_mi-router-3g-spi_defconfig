@@ -1,5 +1,5 @@
 --flash NOR
---mtdparts "192k(u-boot),64k(u-boot-env),64k(factory),-(firmware)"
+--mtdparts "256k(u-boot),64k(u-boot-env),64k(factory),-(firmware)"
 --model "Xiaomi_Mi_Router_3G_SPI"
 --kernel-offset 0x50000
 --reset-pin 18
